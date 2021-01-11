@@ -1,3 +1,0 @@
-Zum Einfuegen weiterer Strings muss ein Eintrag in der entsprechenden properties Datei stattfinden und eine statische Methode in einer der I18nXXXXUtil Klassen vorgenommen werden.
-Danach ist es moeglich ueber den Aufruf I18nXXXXUtil.getYYYY() den entsprechenden externalisierten und internationalisierten String zu erhalten.
-Um eine weitere Sprache hinzuzufuegen muss eine Properties Datei mit dem entsprechenden Laendercode hinzugefuegt werden und eine Uebersetzung aller, eventuell in einer anderen Datei enthaltenen, Strings mitgeliefert werden.
